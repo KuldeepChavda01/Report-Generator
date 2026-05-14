@@ -1,0 +1,54 @@
+.report-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.report-main-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #000;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.header-logo-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-logo-image {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-brand {
+    font-size: 20pt;
+    font-weight: 700;
+    color: #F26522;
+    line-height: 1;
+    letter-spacing: 1px;
+    font-family: sans-serif;
+}
+
+.logo-legal {
+    font-size: 8pt;
+    color: #333;
+    letter-spacing: 2px;
+    text-transform: capitalize;
+    margin-top: 2px;
+    font-family: sans-serif;
+}

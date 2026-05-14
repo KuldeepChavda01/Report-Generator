@@ -1,0 +1,27 @@
+.table-section-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 15px 0 0 0;
+    padding: 4px 10px;
+    border: 1px solid #000;
+    border-bottom: none;
+}
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #000;
+}
+
+.info-table td {
+    border: 1px solid #000;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 1.2;
+}
+
+.info-table .label {
+    font-weight: 400;
+    width: 20%;
+}

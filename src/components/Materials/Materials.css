@@ -1,0 +1,30 @@
+.materials-container {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.materials-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #000;
+}
+
+.materials-table td {
+    border: 1px solid #000;
+    padding: 6px 10px;
+    font-size: 12px;
+    height: 26px;
+    vertical-align: middle;
+}
+
+.materials-table .label-col {
+    font-weight: 400;
+    width: 25%;
+    background-color: #ffffff;
+}
+
+.materials-table .value-col {
+    width: 25%;
+    font-weight: 300;
+    text-align: left;
+}

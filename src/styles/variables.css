@@ -1,0 +1,8 @@
+:root {
+    --primary-font: 'Inter', -apple-system, sans-serif;
+    --table-border: 1px solid #333;
+    --heading-bg: #f4f4f4;
+    --text-main: #000;
+    --page-width: 210mm;
+    --page-height: 297mm;
+}
